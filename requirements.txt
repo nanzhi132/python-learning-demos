@@ -1,0 +1,8 @@
+# 按需安装，不用全装。math/ 目录是纯标准库，零依赖。
+numpy
+torch --index-url https://download.pytorch.org/whl/cpu
+matplotlib
+pandapower
+onnxruntime
+pillow
+ultralytics  # 只在需要把 yolo11n.pt 导出为 ONNX 时用到

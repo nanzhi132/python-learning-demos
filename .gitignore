@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# 数据与模型文件（运行脚本时自动下载/生成，不入库）
+*.npz
+*.pt
+*.onnx
+runs/
+
+# 系统文件
+.DS_Store
