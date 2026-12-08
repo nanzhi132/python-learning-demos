@@ -1,4 +1,4 @@
-# 按需安装，不用全装。math/ 目录是纯标准库，零依赖。
+# 按需安装，不用全装。
 numpy
 torch --index-url https://download.pytorch.org/whl/cpu
 matplotlib
